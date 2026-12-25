@@ -1,0 +1,3 @@
+{
+  "buildCommand": "node scripts/build-env-summary.js && cd packages/dashboard && bun run build"
+}

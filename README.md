@@ -71,7 +71,7 @@ Relevant frontend entry points:
 - `packages/dashboard/src/panels/PnlPanel.tsx`
 - `packages/dashboard/src/hooks.tsx`
 
-## Notes On Legacy TVL Code
+## Notes on Legacy TVL Code
 
 This repository still contains the older TVL stack:
 
